@@ -1,0 +1,31 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "app_state.c"
+        "app_drivers.c"
+        "app_button.c"
+        "dht11.c"
+        "ssd1306.c"
+        "app_wifi.c"
+        "app_rmaker.c"
+        "app_insights.c"
+        "app_tasks.c"
+        "app_notify.c"
+        "app_voice.c"
+        "app_ota.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_timer
+        esp_adc
+        esp_rom
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_driver_i2c
+        app_update
+        esp_app_format
+        esp_partition
+)

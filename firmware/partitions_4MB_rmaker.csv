@@ -1,0 +1,11 @@
+# Name,          Type, SubType,  Offset,   Size,     Flags
+# Standard ESP RainMaker 4 MB layout (keeps fctry @0x340000 so existing claimed certs survive)
+esp_secure_cert, 0x3F, ,         0xd000,   0x2000,   encrypted
+nvs_key,         data, nvs_keys, 0xf000,   0x1000,   encrypted
+nvs,             data, nvs,      0x10000,  0x6000,
+otadata,         data, ota,      ,         0x2000,
+phy_init,        data, phy,      ,         0x1000,
+ota_0,           app,  ota_0,    0x20000,  0x190000,
+ota_1,           app,  ota_1,    ,         0x190000,
+fctry,           data, nvs,      0x340000, 0x6000,
+coredump,        data, coredump, 0x350000, 0x10000,

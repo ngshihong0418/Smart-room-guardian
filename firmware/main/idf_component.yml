@@ -1,0 +1,8 @@
+## IDF Component Manager manifest
+## Pulled automatically on first `idf.py build`
+dependencies:
+  idf: ">=6.0"
+  espressif/esp_rainmaker: "*"
+  espressif/esp_insights: "*"
+  espressif/network_provisioning: "*"
+  espressif/qrcode: "*"
